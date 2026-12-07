@@ -11,3 +11,21 @@ menus << "サラダ"
 p menus
 # menusのインデックス番号が3の要素を出力してください
 puts menus[3]
+
+#第一次运行 2 = 0 少了一个等于号 没有输出 补全后正常运行
+numbers = [3, 8, 5, 11, 7]
+
+# each文の中で、偶数はnextでスキップし、10より大きい数が来たらbreakで終了し、それ以外の数を出力してください
+numbers.each do |number|
+next if number % 2 == 0
+break if number >=10
+puts number
+end
+
+#第一次运行 math没有加引号 结果报错 补全后正常运行 
+# 変数examにハッシュを代入してください
+exam = {"subject"=>"Math","score"=>80}
+
+# 変数examを出力してください
+
+puts exam
