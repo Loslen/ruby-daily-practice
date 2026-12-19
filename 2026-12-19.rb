@@ -7,3 +7,16 @@ expensive = prices.select do |price|
     price >= 500;
 end
 puts expensive
+
+#因为key？后面没有写参数 报错 加上(:price) 后 正常运行 
+
+menu = {name: "ピザ", price: 800}
+
+# 以下を1行ずつ出力してください
+# ・menuの全てのキー
+# ・menuの全ての値
+# ・menuにキー :price が存在するかどうか
+puts menu.keys
+puts menu.values
+puts menu.key?(:price)
+
